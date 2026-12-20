@@ -11,6 +11,6 @@ I design and build enterprise AI agents. My day job is applied AI at Salesforce,
 - [agentforce-speech-app](https://github.com/ejochims/agentforce-speech-app): a voice app for Agentforce agents that I use in customer meetings.
 - [alpine-nutrition-workspaces](https://github.com/ejochims/alpine-nutrition-workspaces): two web workspaces that read and write Salesforce Consumer Goods Cloud through MCP.
 
-**What I work on:** agent evaluation, MCP servers and tool design, OAuth and delegated access, and front ends that sit on top of a system of record.
+I mostly work on agent evaluation, MCP servers and tool design, OAuth and delegated access, and front ends on top of systems of record.
 
 Personal projects; views are my own.
